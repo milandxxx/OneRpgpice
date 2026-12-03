@@ -1,0 +1,6 @@
+"""Configuracion general del juego OneRpgpice."""
+
+TITLE = "OneRpgpice"
+SCREEN_WIDTH = 1024
+SCREEN_HEIGHT = 768
+FPS = 60

@@ -1,4 +1,5 @@
 # Estado completo de la partida. Solo datos, sin pygame.
+from models.character import Character
 from models.inventory import Inventory
 
 
@@ -29,3 +30,15 @@ class GameState:
             "story_flags": sorted(self.story_flags),
             "story_step": self.story_step,
         }
+
+    @classmethod
+    def from_dict(cls, data):
+        return cls(
+            party=[Character.from_dict(entry) for entry in data.get("party", [])],
+            inventory=Inventory.from_dict(data.get("inventory", {})),
+            current_map=data.get("current_map", "foosha"),
+            player_x=data.get("player_x", 0),
+            player_y=data.get("player_y", 0),
+            story_flags=data.get("story_flags", []),
+            story_step=data.get("story_step", 0),
+        )

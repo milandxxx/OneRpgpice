@@ -1,6 +1,5 @@
 # Contenedor de inyeccion de dependencias: crea repositorios y servicios
-# y los conecta. Los controladores se crean con sus metodos create_*,
-# que se agregan en el bloque de controladores.
+# y los conecta. Los controladores se agregan en el bloque de controladores.
 from repositories.character_repository import CharacterRepository
 from repositories.skill_repository import SkillRepository
 from repositories.item_repository import ItemRepository
@@ -31,5 +30,7 @@ class Container:
         self.progression_service = ProgressionService()
         self.inventory_service = InventoryService(self.item_repository)
         self.world_service = WorldService(self.map_repository, self.character_repository)
-        self.dialog_service = DialogService(self.story_repository)
-        self.save_service = SaveService(self.save_repository)
+        self.dialog_service = DialogService(self.story_repository, self.character_repository)
+        self.save_service = SaveService(
+            self.save_repository, self.character_repository, self.map_repository
+        )

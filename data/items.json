@@ -1,0 +1,23 @@
+[
+  {
+    "item_id": "onigiri",
+    "name": "Onigiri",
+    "kind": "heal",
+    "value": 40,
+    "description": "Restaura 40 HP."
+  },
+  {
+    "item_id": "meat",
+    "name": "Carne grande",
+    "kind": "heal",
+    "value": 80,
+    "description": "Restaura 80 HP."
+  },
+  {
+    "item_id": "log_pose",
+    "name": "Log Pose",
+    "kind": "key",
+    "value": 0,
+    "description": "Senala la siguiente isla."
+  }
+]

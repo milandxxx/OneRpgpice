@@ -1,0 +1,30 @@
+[
+  {
+    "skill_id": "gomu_pistol",
+    "name": "Gomu Pistol",
+    "cost": 0,
+    "power": 1.2,
+    "kind": "damage"
+  },
+  {
+    "skill_id": "gum_punch",
+    "name": "Golpe de goma",
+    "cost": 2,
+    "power": 1.8,
+    "kind": "damage"
+  },
+  {
+    "skill_id": "three_sword_style",
+    "name": "Estilo de tres espadas",
+    "cost": 2,
+    "power": 1.9,
+    "kind": "damage"
+  },
+  {
+    "skill_id": "clima_tact",
+    "name": "Clima-Tact",
+    "cost": 3,
+    "power": 2.2,
+    "kind": "damage"
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "players": [
+    {
+      "char_id": "luffy",
+      "name": "Luffy",
+      "max_hp": 120,
+      "attack": 18,
+      "defense": 6,
+      "speed": 14,
+      "level": 1,
+      "exp": 0,
+      "skill_ids": ["gomu_pistol", "gum_punch"]
+    },
+    {
+      "char_id": "zoro",
+      "name": "Zoro",
+      "max_hp": 110,
+      "attack": 20,
+      "defense": 8,
+      "speed": 12,
+      "level": 1,
+      "exp": 0,
+      "skill_ids": ["three_sword_style"]
+    },
+    {
+      "char_id": "nami",
+      "name": "Nami",
+      "max_hp": 80,
+      "attack": 10,
+      "defense": 4,
+      "speed": 16,
+      "level": 1,
+      "exp": 0,
+      "skill_ids": ["clima_tact"]
+    }
+  ],
+  "enemies": [
+    {
+      "char_id": "marine_soldier",
+      "name": "Soldado marine",
+      "max_hp": 60,
+      "attack": 12,
+      "defense": 4,
+      "speed": 10,
+      "exp_reward": 20,
+      "berry_reward": 30,
+      "skill_ids": []
+    },
+    {
+      "char_id": "marine_captain",
+      "name": "Capitan marine",
+      "max_hp": 150,
+      "attack": 18,
+      "defense": 9,
+      "speed": 11,
+      "exp_reward": 60,
+      "berry_reward": 120,
+      "skill_ids": []
+    }
+  ]
+}

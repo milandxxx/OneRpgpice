@@ -1,0 +1,35 @@
+{
+  "chapter": 1,
+  "scenes": [
+    {
+      "id": "foosha_start",
+      "map": "foosha",
+      "lines": [
+        {"speaker": "Luffy", "text": "Voy a ser el Rey de los Piratas!"},
+        {"speaker": "Narrador", "text": "Luffy deja Foosha Village rumbo al mar."}
+      ],
+      "next": "shells_marine"
+    },
+    {
+      "id": "shells_marine",
+      "map": "shells_town",
+      "trigger": "enter_map",
+      "lines": [
+        {"speaker": "Marine", "text": "Alto ahi, pirata!"},
+        {"speaker": "Luffy", "text": "Tendras que atraparme primero!"}
+      ],
+      "battle": "marine_soldier",
+      "next": "zoro_joins"
+    },
+    {
+      "id": "zoro_joins",
+      "map": "shells_town",
+      "lines": [
+        {"speaker": "Zoro", "text": "Ese marine no era ningun rival. Te sigo."},
+        {"speaker": "Luffy", "text": "Bienvenido a la tripulacion!"}
+      ],
+      "recruit": "zoro",
+      "next": null
+    }
+  ]
+}
